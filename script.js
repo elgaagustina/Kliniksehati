@@ -22,7 +22,7 @@ function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');cl
 /* Navigasi */
 const MENU=[['dashboard','▦','Dashboard'],['tambah','＋','Input pasien'],['daftar','☰','Daftar pasien']];
 const nav=$('#nav');
-nav.append(el('div',{class:'logo'},el('i',{},'+'),'Klinik Sehat'));
+nav.append(el('div',{class:'logo'},el('i',{},'+'),'Klinik Sehati'));
 MENU.forEach(([id,ic,lb])=>nav.append(el('button',{'data-v':id,onclick:()=>show(id)},el('span',{'aria-hidden':'true'},ic),lb)));
 nav.append(el('div',{class:'spacer'}));
 function show(id){
